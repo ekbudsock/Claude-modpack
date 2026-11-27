@@ -1,0 +1,27 @@
+{
+ "id": "DS-LIB1-C01-006",
+ "prerequisites": [
+  "DS-LIB1-C01-005"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T3",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "scavenge",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T3",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+   "persona_name": "DS-LIB1-NPC01_Persona",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Read: locate third tower, use green crystal, hand in Zarathax; third tower mapped to DS_ToK_T3 by guess."
+}

@@ -1,0 +1,15 @@
+{
+ "id": "DS-LIB2-C02-003",
+ "prerequisites": [
+  "DS-LIB2-C04-002"
+ ],
+ "goals": [
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+   "persona_name": "DS-LIB2-NPC02_Persona",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Read: talk to Mavra Flamewing (prereq Stone Soup); Mavra's ID number guessed."
+}

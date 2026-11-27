@@ -1,0 +1,1218 @@
+{
+ "summary": {
+  "level": 0.0,
+  "prereq_exact": 0.9,
+  "prereq_f1": 0.9,
+  "goal_count": 0.85,
+  "goal_types_exact": 0.6,
+  "goal_type_recall": 0.8113095238095237,
+  "zone_exact": 0.5625,
+  "zone_area": 0.7625,
+  "persona_exact": 0.05,
+  "bounty_total": 0.6666666666666666
+ },
+ "rows": {
+  "DS-ACAD-C01-002": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-ACAD-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "DS-ACAD1-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-ACAD-C01-002",
+    "prerequisites": [
+     "DS-ACAD-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "DS-ACAD1-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Goals/prereq read from wiki (explore Crystal Grove, locate Miners Camp, talk Zarek); Zarek's persona ID number is guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-ACAD1-C01-002": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-ACAD1-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "DS-ACAD1-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-ACAD1-C01-002",
+    "prerequisites": [
+     "DS-ACAD1-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 6
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "DS-ACAD1-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Wiki page for this ID is actually 'The Final Countdown' (Malistaire), so goals are guessed from title/area pattern; prereq inferred from index order."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 0,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.14285714285714285,
+    "zone_exact": 0.16666666666666666,
+    "zone_area": 0.16666666666666666,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-ACAD1-C04-002": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-ACAD1-C04-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Crystal_T9",
+      "persona_name": "DS-ACAD1-NPC03",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-ACAD1-C04-002",
+    "prerequisites": [
+     "DS-ACAD1-C04-001"
+    ],
+    "goals": [
+     {
+      "type": "scavenge",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "",
+      "bounty_total": 4
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+      "persona_name": "DS-ACAD1-NPC03_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read from wiki: collect 4 crates then talk to Milaka; 'collect' mapped to scavenge, Milaka's NPC number guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.5,
+    "zone_exact": 0.0,
+    "zone_area": 0.5,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-ACAD2-C01-003": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-ACAD2-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Amphitheatre_T8",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+      "persona_name": "DS-ACAD2-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-ACAD2-C01-003",
+    "prerequisites": [
+     "DS-ACAD2-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Amphitheatre_T1",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+      "persona_name": "DS-ACAD2-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: locate Staging Room, talk Vidor; the Staging Room interior zone and Vidor's ID are guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 0.5,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-ACAD2-C01-008": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-ACAD2-C01-007"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+      "persona_name": "",
+      "bounty_total": 3
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+      "persona_name": "DS-ACAD2-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-ACAD2-C01-008",
+    "prerequisites": [
+     "DS-ACAD2-C01-007"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+      "persona_name": "",
+      "bounty_total": 8
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+      "persona_name": "DS-ACAD2-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: defeat Terrorwing Talonmasters, collect 8 armor pieces (KillCollect bounty total 8), hand in Vidor; persona ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": 0.0
+   }
+  },
+  "DS-LIB-C01-001": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-MAIN-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior",
+      "persona_name": "DS-LIB-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB-C01-001",
+    "prerequisites": [
+     "DS-MAIN-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "scavenge",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library",
+      "persona_name": "DS-LIB-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: use Knowledge Crystal, talk Milos; 'use' mapped to scavenge (as in other DS-touching templates), Milos ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.5,
+    "zone_exact": 0.0,
+    "zone_area": 0.5,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-LIB1-C01-001": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "DS-LIB1-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB1-C01-001",
+    "prerequisites": [
+     "DS-LIB-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "DS-LIB1-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: defeat Loathsome Creeper & collect Tower Key, talk Zarathax; zone assumed outdoor Tower Archives, ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": 1.0
+   }
+  },
+  "DS-LIB1-C01-006": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB1-C01-005"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "DS-LIB1-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB1-C01-006",
+    "prerequisites": [
+     "DS-LIB1-C01-005"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T3",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "scavenge",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T3",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+      "persona_name": "DS-LIB1-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: locate third tower, use green crystal, hand in Zarathax; third tower mapped to DS_ToK_T3 by guess."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.6666666666666666,
+    "zone_exact": 0.3333333333333333,
+    "zone_area": 0.6666666666666666,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-LIB2-C02-003": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB2-C04-002"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "DS-LIB2-NPC05_Warrior5",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB2-C02-003",
+    "prerequisites": [
+     "DS-LIB2-C04-002"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "DS-LIB2-NPC02_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: talk to Mavra Flamewing (prereq Stone Soup); Mavra's ID number guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-LIB2-C02-008": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB3-C01-004"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "DS-LIB2-NPC02",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB2-C02-008",
+    "prerequisites": [
+     "DS-LIB3-C01-004"
+    ],
+    "goals": [
+     {
+      "type": "scavenge",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "DS-LIB2-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: use Giant Crystal, talk Laszlo; prereq Stone Free mapped via index; Laszlo ID guessed as NPC01."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.5,
+    "zone_exact": 0.5,
+    "zone_area": 0.5,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-LIB2-C04-002": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB2-C04-001"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "DS-LIB2-NPC02",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB2-C04-002",
+    "prerequisites": [
+     "DS-LIB2-C04-001"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "persona_name": "DS-LIB2-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: talk to Laszlo in Plaza of Conquests; ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-LIB3-C01-003": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB3-C02-005"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T15",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T15",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+      "persona_name": "DS-LIB3-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB3-C01-003",
+    "prerequisites": [
+     "DS-LIB3-C02-005"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T2",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T2",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+      "persona_name": "DS-LIB3-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: locate Vault 1933, defeat Vasek & collect Portal Stone, talk Belia; vault interior zone and Belia ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 0.3333333333333333,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": 1.0
+   }
+  },
+  "DS-LIB3-C02-004": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB3-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_HallOfTime",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+      "persona_name": "DS-LIB3-NPC02",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-LIB3-C02-004",
+    "prerequisites": [
+     "DS-LIB3-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "scavenge",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+      "persona_name": "DS-LIB3-NPC02_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: use Time Crystal, talk Edrik; zone of crystal and Edrik ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.5,
+    "zone_exact": 0.5,
+    "zone_area": 0.5,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-MAIN-C01-004": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-LIB-C02-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Necropolis_Gauntlet_5Room2",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Necropolis_Gauntlet_5Room2_Sub/5Room2_5",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_Hub_Cathedral",
+      "persona_name": "DS-HUB-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-MAIN-C01-004",
+    "prerequisites": [
+     "DS-MAIN-C01-003"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_Hub_Cathedral",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_Hub_Cathedral",
+      "persona_name": "DS-HUB-NPC01",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Wiki page is the Fire Shield spell, not the quest; goals fully guessed; DS-HUB-NPC01 (Cyrus Drake) seen in WC-MAIN-C01-012, prereq from index order."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 0,
+    "prereq_f1": 0.0,
+    "goal_count": 0,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.6666666666666666,
+    "zone_exact": 0.3333333333333333,
+    "zone_area": 0.3333333333333333,
+    "persona_exact": 1.0,
+    "bounty_total": 1.0
+   }
+  },
+  "DS-NEC1-C01-002": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-NEC1-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "DS-NEC1-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-NEC1-C01-002",
+    "prerequisites": [
+     "DS-NEC1-C01-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "DS-NEC1-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: locate three drake statues, talk Castamir; statues assumed outdoor Hatchery waypoints, ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-NEC1-C01-007": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-NEC1-C02-002"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "persona_name": "DS-NEC-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-NEC1-C01-007",
+    "prerequisites": [
+     "DS-NEC1-C01-006"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "persona_name": "DS-NEC-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: talk to Crystal Guide in Necropolis; prereq 'Feels So Good' not in index so used preceding ID; Crystal Guide ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 0,
+    "prereq_f1": 0.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-NEC1-C05-002": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-NEC1-C05-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "WizardCity/WC_Golem_Tower",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "WizardCity/Interiors/WC_Fire_Cave",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "DS-NEC1-NPC05",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-NEC1-C05-002",
+    "prerequisites": [
+     "DS-NEC1-C05-001"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Hatchery_T2",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Hatchery_T2",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+      "persona_name": "DS-NEC1-NPC02_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: locate Dragon's Mouth Cave, locate Brazier, talk Ancient Matriarch; cave interior number and Matriarch ID guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 0.3333333333333333,
+    "zone_area": 0.3333333333333333,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  },
+  "DS-NEC2-C01-001": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-NEC-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "",
+      "bounty_total": 3
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "DS-NEC2-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-NEC2-C01-001",
+    "prerequisites": [
+     "DS-NEC-C01-002"
+    ],
+    "goals": [
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "",
+      "bounty_total": 6
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "DS-NEC2-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: defeat Manascale Sorcerers & collect 6 crystals, talk Zanetta; Zanetta = DS-NEC2-NPC01_Persona confirmed from KT-BAL-C06-001 sound files."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 1.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": 0.0
+   }
+  },
+  "DS-NEC2-C01-006": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-NEC2-C01-005"
+    ],
+    "goals": [
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "DS-NEC2-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-NEC2-C01-006",
+    "prerequisites": [
+     "DS-NEC2-C01-005"
+    ],
+    "goals": [
+     {
+      "type": "scavenge",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "scavenge",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "waypoint",
+      "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Arena_T1",
+      "persona_name": "",
+      "bounty_total": 0
+     },
+     {
+      "type": "bounty",
+      "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Arena_T1",
+      "persona_name": "",
+      "bounty_total": 1
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "DS-NEC2-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: use crystal storage, use crystal stand, defeat Valerik, talk Zanetta; hidden waypoint and Valerik's interior zone inferred."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 0,
+    "goal_types_exact": 0,
+    "goal_type_recall": 0.75,
+    "zone_exact": 0.25,
+    "zone_area": 0.75,
+    "persona_exact": 0.0,
+    "bounty_total": 1.0
+   }
+  },
+  "DS-NEC2-C01-011": {
+   "truth": {
+    "level": 1,
+    "prerequisites": [
+     "DS-NEC2-C01-010"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Arena_T3",
+      "persona_name": "DS-NEC2-NPC03",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior",
+      "persona_name": "DS-LIB-NPC01",
+      "bounty_total": 0
+     }
+    ]
+   },
+   "pred": {
+    "id": "DS-NEC2-C01-011",
+    "prerequisites": [
+     "DS-NEC2-C01-010"
+    ],
+    "goals": [
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "persona_name": "DS-NEC2-NPC02_Persona",
+      "bounty_total": 0
+     },
+     {
+      "type": "persona",
+      "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library",
+      "persona_name": "DS-LIB-NPC01_Persona",
+      "bounty_total": 0
+     }
+    ],
+    "confidence_notes": "Read: talk Irenka in Crucible then Milos in Atheneum; both persona ID numbers guessed."
+   },
+   "score": {
+    "level": 0,
+    "prereq_exact": 1,
+    "prereq_f1": 1.0,
+    "goal_count": 1,
+    "goal_types_exact": 1,
+    "goal_type_recall": 1.0,
+    "zone_exact": 0.0,
+    "zone_area": 1.0,
+    "persona_exact": 0.0,
+    "bounty_total": null
+   }
+  }
+ }
+}

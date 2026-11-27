@@ -1,0 +1,21 @@
+{
+ "id": "DS-ACAD1-C04-002",
+ "prerequisites": [
+  "DS-ACAD1-C04-001"
+ ],
+ "goals": [
+  {
+   "type": "scavenge",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+   "persona_name": "",
+   "bounty_total": 4
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+   "persona_name": "DS-ACAD1-NPC03_Persona",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Read from wiki: collect 4 crates then talk to Milaka; 'collect' mapped to scavenge, Milaka's NPC number guessed."
+}

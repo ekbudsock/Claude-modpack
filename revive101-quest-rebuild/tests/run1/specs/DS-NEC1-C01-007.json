@@ -1,0 +1,15 @@
+{
+ "id": "DS-NEC1-C01-007",
+ "prerequisites": [
+  "DS-NEC1-C01-006"
+ ],
+ "goals": [
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+   "persona_name": "DS-NEC-NPC01_Persona",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Read: talk to Crystal Guide in Necropolis; prereq 'Feels So Good' not in index so used preceding ID; Crystal Guide ID guessed."
+}

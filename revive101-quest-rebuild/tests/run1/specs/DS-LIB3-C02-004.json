@@ -1,0 +1,21 @@
+{
+ "id": "DS-LIB3-C02-004",
+ "prerequisites": [
+  "DS-LIB3-C01-002"
+ ],
+ "goals": [
+  {
+   "type": "scavenge",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+   "persona_name": "DS-LIB3-NPC02_Persona",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Read: use Time Crystal, talk Edrik; zone of crystal and Edrik ID guessed."
+}

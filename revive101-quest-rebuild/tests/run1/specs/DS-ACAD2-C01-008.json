@@ -1,0 +1,21 @@
+{
+ "id": "DS-ACAD2-C01-008",
+ "prerequisites": [
+  "DS-ACAD2-C01-007"
+ ],
+ "goals": [
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+   "persona_name": "",
+   "bounty_total": 8
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+   "persona_name": "DS-ACAD2-NPC01_Persona",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Read: defeat Terrorwing Talonmasters, collect 8 armor pieces (KillCollect bounty total 8), hand in Vidor; persona ID guessed."
+}

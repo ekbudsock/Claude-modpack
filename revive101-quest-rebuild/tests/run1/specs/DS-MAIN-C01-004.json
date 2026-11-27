@@ -1,0 +1,21 @@
+{
+ "id": "DS-MAIN-C01-004",
+ "prerequisites": [
+  "DS-MAIN-C01-003"
+ ],
+ "goals": [
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_Hub_Cathedral",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_Hub_Cathedral",
+   "persona_name": "DS-HUB-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Wiki page is the Fire Shield spell, not the quest; goals fully guessed; DS-HUB-NPC01 (Cyrus Drake) seen in WC-MAIN-C01-012, prereq from index order."
+}

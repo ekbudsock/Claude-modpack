@@ -1,0 +1,27 @@
+{
+ "id": "DS-NEC1-C05-002",
+ "prerequisites": [
+  "DS-NEC1-C05-001"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Hatchery_T2",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Hatchery_T2",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+   "persona_name": "DS-NEC1-NPC02_Persona",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Read: locate Dragon's Mouth Cave, locate Brazier, talk Ancient Matriarch; cave interior number and Matriarch ID guessed."
+}
