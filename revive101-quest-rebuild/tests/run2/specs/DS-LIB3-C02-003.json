@@ -1,0 +1,15 @@
+{
+ "id": "DS-LIB3-C02-003",
+ "prerequisites": [
+  "DS-LIB3-C02-002"
+ ],
+ "goals": [
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+   "persona_name": "DS-LIB3-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Single talk goal to Belia Windgazer; persona number guessed."
+}

@@ -1,0 +1,15 @@
+{
+ "id": "DS-NEC1-C05-006",
+ "prerequisites": [
+  "DS-ACAD2-C01-012"
+ ],
+ "goals": [
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Hub_Academy",
+   "persona_name": "DS-ACAD-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Single talk goal to Ashley the Fire Tree in the Academy hub."
+}

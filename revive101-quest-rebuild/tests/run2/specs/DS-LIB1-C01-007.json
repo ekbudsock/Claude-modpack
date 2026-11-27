@@ -1,0 +1,21 @@
+{
+ "id": "DS-LIB1-C01-007",
+ "prerequisites": [
+  "DS-LIB1-C01-006"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T5",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+   "persona_name": "DS-LIB1-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Dragon Claw Key location guessed as a crystal-teleport-only Tower Archives tower (T5); low confidence on room."
+}

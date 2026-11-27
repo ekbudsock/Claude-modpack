@@ -1,0 +1,21 @@
+{
+ "id": "DS-LIB2-C04-001",
+ "prerequisites": [
+  "DS-LIB2-C03-002"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Plaza_T1",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+   "persona_name": "DS-LIB2-NPC04",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Wiki gives no prequest; assumed general-recommendation sequence C03->C04. Tower of War guessed as DS_Plaza_T1; Halina persona number guessed."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "DS-MAIN-C01-003",
+ "prerequisites": [
+  "DS-MAIN-C01-002"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+   "persona_name": "DS-NEC-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Explore Necropolis then talk to the Necropolis Crystal Guide, persona id guessed as DS-NEC-NPC01."
+}

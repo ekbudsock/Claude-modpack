@@ -1,0 +1,27 @@
+{
+ "id": "DS-ACAD2-C01-004",
+ "prerequisites": [
+  "DS-ACAD2-C01-003"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Amphitheatre_T3",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Amphitheatre_T3",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+   "persona_name": "DS-ACAD2-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Kraysys boss tower guessed (Amphitheatre T3, quest-only entry); Vidor assumed DS-ACAD2-NPC01 as giver of C01 chain."
+}

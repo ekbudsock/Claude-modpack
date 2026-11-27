@@ -1,0 +1,21 @@
+{
+ "id": "DS-ACAD-C01-003",
+ "prerequisites": [
+  "DS-ACAD1-C04-004"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Hub_Academy",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Hub_Academy",
+   "persona_name": "DS-ACAD-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Fire Forge location assumed in Academy hub near Ashley; Ashley persona number guessed from chain C01 = NPC01 heuristic; hand-in not given on wiki."
+}

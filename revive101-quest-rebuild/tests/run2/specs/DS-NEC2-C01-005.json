@@ -1,0 +1,27 @@
+{
+ "id": "DS-NEC2-C01-005",
+ "prerequisites": [
+  "DS-NEC2-C01-004"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Arena_T1",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+   "persona_name": "DS-NEC2-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Crystal Stand in the Crucible teleports to a duel room; Katia fight placed in DS_Arena_T1 (quest-only entry)."
+}

@@ -1,0 +1,15 @@
+{
+ "id": "DS-ACAD1-C01-003",
+ "prerequisites": [
+  "DS-ACAD1-C01-002"
+ ],
+ "goals": [
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+   "persona_name": "DS-ACAD1-NPC02",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Single talk goal; Milaka's persona number (NPC02) guessed since she likely gives the C02 chain."
+}

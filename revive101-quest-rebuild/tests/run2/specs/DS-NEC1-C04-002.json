@@ -1,0 +1,21 @@
+{
+ "id": "DS-NEC1-C04-002",
+ "prerequisites": [
+  "DS-NEC1-C05-005"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+   "persona_name": "DS-ACAD2-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Explore the Forum (Amphitheatre zone) then talk to Vidor Drakesmith."
+}

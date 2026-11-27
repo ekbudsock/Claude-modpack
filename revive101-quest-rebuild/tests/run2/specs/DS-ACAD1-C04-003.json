@@ -1,0 +1,33 @@
+{
+ "id": "DS-ACAD1-C04-003",
+ "prerequisites": [
+  "DS-ACAD1-C04-002"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Crystal_T4",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Crystal_T4",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A3_Kings/Interiors/DS_Crystal_T4",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z1_CrystalGrove",
+   "persona_name": "DS-ACAD1-NPC02",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Chronius tower guessed as a quest-only Crystal Grove tower (T4, no direct entrance); table collection modelled as waypoint."
+}

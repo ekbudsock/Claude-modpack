@@ -1,0 +1,21 @@
+{
+ "id": "DS-NEC1-C01-001",
+ "prerequisites": [
+  "DS-NEC-C01-001"
+ ],
+ "goals": [
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+   "persona_name": "",
+   "bounty_total": 4
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+   "persona_name": "DS-NEC1-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Kill-and-collect bounty of Terrorwing Warlocks (4 per wiki, real may be lower) in Drake Hatchery; Castamir guessed DS-NEC1-NPC01."
+}

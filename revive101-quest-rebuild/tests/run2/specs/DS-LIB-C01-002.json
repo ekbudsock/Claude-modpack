@@ -1,0 +1,21 @@
+{
+ "id": "DS-LIB-C01-002",
+ "prerequisites": [
+  "DS-LIB-C01-001"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower",
+   "persona_name": "DS-LIB1-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Locate Tower Archives = waypoint into DS_A1Z1_WizardTower, then talk to Zarathax (guessed DS-LIB1-NPC01)."
+}

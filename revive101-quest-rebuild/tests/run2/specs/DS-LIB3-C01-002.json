@@ -1,0 +1,27 @@
+{
+ "id": "DS-LIB3-C01-002",
+ "prerequisites": [
+  "DS-LIB3-C02-003"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+   "persona_name": "DS-LIB3-NPC01",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm",
+   "persona_name": "DS-LIB3-NPC02",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Crystal Charger assumed in the Grand Chasm zone; Belia gives C01 chain (NPC01), Edrik gives C02 chain (NPC02)."
+}

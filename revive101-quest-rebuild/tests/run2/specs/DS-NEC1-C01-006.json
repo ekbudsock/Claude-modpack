@@ -1,0 +1,21 @@
+{
+ "id": "DS-NEC1-C01-006",
+ "prerequisites": [
+  "DS-NEC1-C01-005"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z1_Hatchery",
+   "persona_name": "DS-NEC1-NPC02",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Use Crystal Stand waypoint in Hatchery, then Kimerith (guessed NPC02, giver of C02 chain)."
+}

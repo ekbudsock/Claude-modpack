@@ -1,0 +1,27 @@
+{
+ "id": "DS-NEC2-C01-010",
+ "prerequisites": [
+  "DS-NEC2-C01-009"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_A2_Battle/Interiors/DS_Arena_T1",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+   "persona_name": "DS-NEC2-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Same structure as Judge Not; Boris Blackrock duel room guessed as DS_Arena_T1."
+}

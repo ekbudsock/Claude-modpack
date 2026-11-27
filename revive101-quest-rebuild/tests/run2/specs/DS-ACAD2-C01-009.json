@@ -1,0 +1,21 @@
+{
+ "id": "DS-ACAD2-C01-009",
+ "prerequisites": [
+  "DS-ACAD2-C01-008"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A3_Kings/DS_A3Z2_Amphitheatre",
+   "persona_name": "DS-ACAD2-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "'Collect 6 Brimstone' treated as a waypoint interaction in the Forum per rule 1; could instead be a scavenge of 6."
+}

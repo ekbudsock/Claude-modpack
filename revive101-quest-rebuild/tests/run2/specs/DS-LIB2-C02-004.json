@@ -1,0 +1,27 @@
+{
+ "id": "DS-LIB2-C02-004",
+ "prerequisites": [
+  "DS-LIB2-C06-001"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Plaza_T4",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "bounty",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Plaza_T4",
+   "persona_name": "",
+   "bounty_total": 1
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+   "persona_name": "DS-LIB2-NPC02",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Prereq from wiki (The Best Defense); summoning crystal/Earth Elemental fight placed in quest-only Plaza tower T4; Laszlo persona number guessed."
+}

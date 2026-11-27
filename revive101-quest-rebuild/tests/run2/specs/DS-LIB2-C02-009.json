@@ -1,0 +1,21 @@
+{
+ "id": "DS-LIB2-C02-009",
+ "prerequisites": [
+  "DS-LIB2-C02-008"
+ ],
+ "goals": [
+  {
+   "type": "waypoint",
+   "destination_zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+   "persona_name": "",
+   "bounty_total": 0
+  },
+  {
+   "type": "persona",
+   "destination_zone": "DragonSpire/DS_Hub_Cathedral",
+   "persona_name": "DS-HUB-NPC01",
+   "bounty_total": 0
+  }
+ ],
+ "confidence_notes": "Explore Necropolis waypoint then talk to Cyrus Drake (DS-HUB-NPC01) in the Basilica; fairly confident."
+}

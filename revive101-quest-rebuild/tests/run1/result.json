@@ -1,6 +1,5 @@
 {
  "summary": {
-  "level": 0.0,
   "prereq_exact": 0.9,
   "prereq_f1": 0.9,
   "goal_count": 0.85,
@@ -67,7 +66,6 @@
     "confidence_notes": "Goals/prereq read from wiki (explore Crystal Grove, locate Miners Camp, talk Zarek); Zarek's persona ID number is guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -152,7 +150,6 @@
     "confidence_notes": "Wiki page for this ID is actually 'The Final Countdown' (Malistaire), so goals are guessed from title/area pattern; prereq inferred from index order."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 0,
@@ -207,7 +204,6 @@
     "confidence_notes": "Read from wiki: collect 4 crates then talk to Milaka; 'collect' mapped to scavenge, Milaka's NPC number guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -262,7 +258,6 @@
     "confidence_notes": "Read: locate Staging Room, talk Vidor; the Staging Room interior zone and Vidor's ID are guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -317,7 +312,6 @@
     "confidence_notes": "Read: defeat Terrorwing Talonmasters, collect 8 armor pieces (KillCollect bounty total 8), hand in Vidor; persona ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -372,7 +366,6 @@
     "confidence_notes": "Read: use Knowledge Crystal, talk Milos; 'use' mapped to scavenge (as in other DS-touching templates), Milos ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -427,7 +420,6 @@
     "confidence_notes": "Read: defeat Loathsome Creeper & collect Tower Key, talk Zarathax; zone assumed outdoor Tower Archives, ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -494,7 +486,6 @@
     "confidence_notes": "Read: locate third tower, use green crystal, hand in Zarathax; third tower mapped to DS_ToK_T3 by guess."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -537,7 +528,6 @@
     "confidence_notes": "Read: talk to Mavra Flamewing (prereq Stone Soup); Mavra's ID number guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -592,7 +582,6 @@
     "confidence_notes": "Read: use Giant Crystal, talk Laszlo; prereq Stone Free mapped via index; Laszlo ID guessed as NPC01."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -635,7 +624,6 @@
     "confidence_notes": "Read: talk to Laszlo in Plaza of Conquests; ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -702,7 +690,6 @@
     "confidence_notes": "Read: locate Vault 1933, defeat Vasek & collect Portal Stone, talk Belia; vault interior zone and Belia ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -757,7 +744,6 @@
     "confidence_notes": "Read: use Time Crystal, talk Edrik; zone of crystal and Edrik ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -818,7 +804,6 @@
     "confidence_notes": "Wiki page is the Fire Shield spell, not the quest; goals fully guessed; DS-HUB-NPC01 (Cyrus Drake) seen in WC-MAIN-C01-012, prereq from index order."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 0,
     "prereq_f1": 0.0,
     "goal_count": 0,
@@ -897,7 +882,6 @@
     "confidence_notes": "Read: locate three drake statues, talk Castamir; statues assumed outdoor Hatchery waypoints, ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -940,7 +924,6 @@
     "confidence_notes": "Read: talk to Crystal Guide in Necropolis; prereq 'Feels So Good' not in index so used preceding ID; Crystal Guide ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 0,
     "prereq_f1": 0.0,
     "goal_count": 1,
@@ -1007,7 +990,6 @@
     "confidence_notes": "Read: locate Dragon's Mouth Cave, locate Brazier, talk Ancient Matriarch; cave interior number and Matriarch ID guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -1062,7 +1044,6 @@
     "confidence_notes": "Read: defeat Manascale Sorcerers & collect 6 crystals, talk Zanetta; Zanetta = DS-NEC2-NPC01_Persona confirmed from KT-BAL-C06-001 sound files."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
@@ -1147,7 +1128,6 @@
     "confidence_notes": "Read: use crystal storage, use crystal stand, defeat Valerik, talk Zanetta; hidden waypoint and Valerik's interior zone inferred."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 0,
@@ -1202,7 +1182,6 @@
     "confidence_notes": "Read: talk Irenka in Crucible then Milos in Atheneum; both persona ID numbers guessed."
    },
    "score": {
-    "level": 0,
     "prereq_exact": 1,
     "prereq_f1": 1.0,
     "goal_count": 1,
